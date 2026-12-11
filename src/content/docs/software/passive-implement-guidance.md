@@ -1,9 +1,9 @@
----\ntitle: Passive Implement Guidance\ndescription: Experimental implement GPS draft correction, receiver setup, operating gates, and lightbars.\n---\n\n# Passive Implement Guidance
-
 **Last updated: December 11, 2026**
 
-Experimental continuous implement draft correction for AgOpenWeb. This document describes
-the current branch implementation, its GPS connection, settings, operating gates, tests, and
+> **Availability:** This experimental feature is on the [`experiment/apache-independent-straight-draft`](https://github.com/D-T25/AgOpenWeb/tree/experiment/apache-independent-straight-draft) branch of the D-T25 AgOpenWeb fork. It is not yet part of the upstream AgOpenWeb release.
+
+Experimental continuous implement draft correction for AgOpenWeb. This page documents
+the current fork implementation, its GPS connection, settings, operating gates, tests, and
 known limits.
 
 ## What it does
@@ -151,7 +151,7 @@ reported for this implementation.
 
 ## Licensing notes
 
-The D-T25 AgOpenWeb fork's [LICENSE.md](https://github.com/D-T25/AgOpenWeb/blob/experiment/apache-independent-straight-draft/LICENSE.md) is Apache-2.0. The rewritten passive
+The AgOpenWeb repository's [LICENSE.md](https://github.com/D-T25/AgOpenWeb/blob/experiment/apache-independent-straight-draft/LICENSE.md) is Apache-2.0. The rewritten passive
 controller, implement GPS receiver, working-point projection, and curve projection files also
 carry Apache-2.0 SPDX headers. This is the independent rewrite; the Twol GPL passive
 implementation was not carried into these files.
