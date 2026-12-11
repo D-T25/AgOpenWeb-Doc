@@ -1,3 +1,8 @@
+---
+title: Passive Implement Guidance
+description: Experimental implement GPS draft correction, receiver setup, operating gates, and lightbars.
+---
+
 **Last updated: December 11, 2026**
 
 > **Availability:** This experimental feature is on the [`experiment/apache-independent-straight-draft`](https://github.com/D-T25/AgOpenWeb/tree/experiment/apache-independent-straight-draft) branch of the D-T25 AgOpenWeb fork. It is not yet part of the upstream AgOpenWeb release.
